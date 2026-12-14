@@ -45,7 +45,7 @@ Featuring both an **interactive futuristic Web HUD** and a powerful **terminal C
 
 | Category | Description | Featured Tools |
 | :--- | :--- | :--- |
-| **👤 Username Intelligence** | Enumerate identity footprints across social platforms | Sherlock, WhatsMyName, Namechk, Usersearch, Instant Username |
+| **👤 Username Intelligence** | Enumerate identity footprints across social platforms | Sherlock, WhatsMyName, Namechk, UserSearch, Instant Username |
 | **📧 Email Reconnaissance** | Verify deliverability, discover company formats & breaches | Hunter, Epieos, Phonebook, Email Checker, MXToolbox |
 | **🌐 Domain & DNS** | Dig into DNS records, subdomains, reverse lookups | Shodan, Censys, Whois DomainTools, DNSlytics, ViewDNS |
 | **📍 IP & Network** | Geo-locate addresses, autonomous systems, port audits | IPinfo, AbuseIPDB, WhatIsMyIP, MAC Vendor Lookup |

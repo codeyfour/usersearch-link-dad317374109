@@ -484,7 +484,7 @@ TOOLS = {
     "Username OSINT": [
         {"name": "Sherlock", "description": "Hunt down social media accounts by username", "command": "sherlock {target}", "requires_install": True, "install_cmd": "pip3 install sherlock-project", "web": None},
         {"name": "Namechk", "description": "Check username availability across platforms", "command": None, "requires_install": False, "install_cmd": None, "web": "https://namechk.com"},
-        {"name": "UserSearch", "description": "Reverse username lookup", "command": None, "requires_install": False, "install_cmd": None, "web": "https://usersearch.org"},
+        {"name": "UserSearch", "description": "Professional username, email and phone research across integrated public and premium data. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid. Enter the identifier manually on the website.", "command": None, "requires_install": False, "install_cmd": None, "web": "https://usersearch.com/", "manual_entry": True},
         {"name": "WhatsMyName", "description": "Username enumeration across websites", "command": None, "requires_install": False, "install_cmd": None, "web": "https://whatsmyname.app"}
     ],
     "Email OSINT": [
@@ -667,7 +667,7 @@ def run_tool(config: Config, api_manager: APIKeyManager, target_manager: TargetM
     # Check if it's a web tool
     if tool["web"]:
         url = tool["web"]
-        if target:
+        if target and not tool.get("manual_entry", False):
             if "{" in url:
                 url = url.replace("{target}", target)
             else:
